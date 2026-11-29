@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-11-29
+- Full review of open GH issues across GerdsenAI org. Key open: Local #474 P0 (Portal alignment, Repowise wiki automation, issue/code consolidation), #499 residuals after #495/#498, #494 Globe Escape ownership; Isaac multi-embodiment research epics (#176 etc.), coach corpus (#228); Communicator #1 Meshtastic/kid communicator decision; Branding #5 reconcile Brand 2.1.0; Research-Chat backlog; cantata voice/desktop; Samson release/security; others.
+- Created new `GerdsenAI-Skills-Consolidated-2026-11-29` private repo with further optimized skills. Strengthened secure inter-app connections. Prioritized security remediation, evidence grounding (grumman-research), issue consolidation procedures, and sourced claims. Added image guidance and generated branded examples.
+- No breaking changes. No GitHub Actions used. Branding preserved (GRUMMAN AI / GerdsenAI, four-section G, Brand 2.1.0). Local-first. Sovereign Intelligence Builds a Brighter Tomorrow.
+
 ## 2026-11-27
 - Full review of open GH issues across GerdsenAI org. Key open: Local Globe Escape (#494), residuals (#499), Isaac coach corpus (#228), Para-Intelligence packages (#99), security (#434/#457/#447), Portal (#474).
 - Created new `GerdsenAI-Skills-Consolidated-2026-11-27` private repo with further optimized skills. Strengthened secure inter-app connections. Prioritized security remediation and evidence grounding.
