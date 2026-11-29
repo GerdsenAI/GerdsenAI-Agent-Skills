@@ -29,7 +29,7 @@ All apps (Local/Portal, Research-Chat, Fleet, Isaac-SHim, Jetson nodes, OSINT-Fu
 - Dot-owned receipts and session invalidation on credential changes
 - UniFi segmentation, no public endpoints for sensitive data
 
-See cyber-defense skill and related repos: GerdsenAI-Skills-Secure-Interconnect, GerdsenAI-Skills-Optimized-2026-11-17, GerdsenAI-Skills-Consolidated-2026-11-21, GerdsenAI-Skills-Consolidated-2026-11-22, GerdsenAI-Skills-Consolidated-2026-11-27, **GerdsenAI-Skills-Consolidated-2026-11-28** (latest).
+See cyber-defense skill and related repos: GerdsenAI-Skills-Secure-Interconnect, GerdsenAI-Skills-Optimized-2026-11-17, GerdsenAI-Skills-Consolidated-2026-11-21, GerdsenAI-Skills-Consolidated-2026-11-22, GerdsenAI-Skills-Consolidated-2026-11-27, GerdsenAI-Skills-Consolidated-2026-11-28, **GerdsenAI-Skills-Consolidated-2026-11-29** (latest).
 
 Related to GerdsenAI-Local #474 (Portal alignment, Repowise wiki, issue consolidation), #457 (security sessions), #434 (trust paths), #447 (eMudhra coordination), #494 (Globe Escape ownership), #499 (review residuals).
 
@@ -45,11 +45,11 @@ Where a GUI or output example applies (Local AI Suite dashboard, Jetson flash lo
 - Reference in README with alt text preserving Brand 2.1.0 copy.
 - Current status: structure ready; example logo above. Generated placeholders in skills (replace with real captures from apps).
 
-Example: Meshtastic mesh visualization and Jetson flash terminal patterns available in skill files.
+Example: Meshtastic mesh visualization and Jetson flash terminal patterns available in skill files and latest consolidated repo.
 
 ## Changelog
 
-See CHANGELOG.md for full history. Latest: 2026-11-28 full issue review and optimization (see GerdsenAI-Skills-Consolidated-2026-11-28).
+See CHANGELOG.md for full history. Latest: 2026-11-29 full issue review and optimization (see GerdsenAI-Skills-Consolidated-2026-11-29).
 
 ## Security
 
@@ -66,5 +66,6 @@ Highly secure by default. Local compute stays local. Do not send lab logs, pinmu
 - GerdsenAI-Skills-Consolidated-2026-11-22
 - GerdsenAI-Skills-Consolidated-2026-11-26
 - GerdsenAI-Skills-Consolidated-2026-11-27
-- **GerdsenAI-Skills-Consolidated-2026-11-28** (latest optimized)
+- GerdsenAI-Skills-Consolidated-2026-11-28
+- **GerdsenAI-Skills-Consolidated-2026-11-29** (latest optimized)
 - GerdsenAI-Local, GerdsenAI-Research-Chat, GerdsenAI-Fleet, GrummanAI-Isaac-SHim, Communicator, GrummanAI-Orin-Camera-Lab, GerdsenAI-OSINT-Fusion, GerdsenAI-Weather-Forecasting
