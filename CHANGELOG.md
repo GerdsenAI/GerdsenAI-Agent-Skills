@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-01
+- Full review of open GH issues across GerdsenAI org. Notable counts: GerdsenAI-Local 65 (incl. #474 P0 Portal/Repowise/issue consolidation, #499 residuals, #494 Globe Escape); GerdsenAI-Research-Chat 170; GerdsenAI-Open-ROS2-Agent 56; GrummanAI-Isaac-SHim 37 (recent bugs on HUD/sidecar/assist, multi-embodiment #176, coach #228); OptiMac 24; GerdsenAI_Samson 21; GerdsenAI-OSINT-Fusion 21; cantata 20; GerdsenAI-Jetson-Orin-Voice-Assistant 17; Communicator #1 Meshtastic; Branding #5 Brand 2.1.0.
+- Created new `GerdsenAI-Skills-Consolidated-2026-12-01` private repo with further optimized skills. Strengthened secure inter-app connections. Prioritized security remediation, evidence grounding (grumman-research), issue consolidation procedures, and sourced claims. Added image guidance and branding examples.
+- No breaking changes. No GitHub Actions used. Branding preserved (GRUMMAN AI / GerdsenAI, four-section G, Brand 2.1.0). Local-first. Sovereign Intelligence Builds a Brighter Tomorrow.
+
 ## 2026-11-29
 - Full review of open GH issues across GerdsenAI org. Key open: Local #474 P0 (Portal alignment, Repowise wiki automation, issue/code consolidation), #499 residuals after #495/#498, #494 Globe Escape ownership; Isaac multi-embodiment research epics (#176 etc.), coach corpus (#228); Communicator #1 Meshtastic/kid communicator decision; Branding #5 reconcile Brand 2.1.0; Research-Chat backlog; cantata voice/desktop; Samson release/security; others.
 - Created new `GerdsenAI-Skills-Consolidated-2026-11-29` private repo with further optimized skills. Strengthened secure inter-app connections. Prioritized security remediation, evidence grounding (grumman-research), issue consolidation procedures, and sourced claims. Added image guidance and generated branded examples.
