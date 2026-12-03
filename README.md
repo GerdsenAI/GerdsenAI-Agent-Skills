@@ -29,9 +29,9 @@ All apps (Local/Portal, Research-Chat, Fleet, Isaac-SHim, Jetson nodes, OSINT-Fu
 - Dot-owned receipts and session invalidation on credential changes
 - UniFi segmentation, no public endpoints for sensitive data
 
-See cyber-defense skill and related repos: GerdsenAI-Skills-Secure-Interconnect, GerdsenAI-Skills-Optimized-2026-11-17, GerdsenAI-Skills-Consolidated-2026-11-21, GerdsenAI-Skills-Consolidated-2026-11-22, GerdsenAI-Skills-Consolidated-2026-11-27, GerdsenAI-Skills-Consolidated-2026-11-28, GerdsenAI-Skills-Consolidated-2026-11-29, **GerdsenAI-Skills-Consolidated-2026-12-01** (latest).
+See cyber-defense skill and related repos: GerdsenAI-Skills-Secure-Interconnect, GerdsenAI-Skills-Optimized-2026-11-17, GerdsenAI-Skills-Consolidated-2026-11-21, GerdsenAI-Skills-Consolidated-2026-11-22, GerdsenAI-Skills-Consolidated-2026-11-27, GerdsenAI-Skills-Consolidated-2026-11-28, GerdsenAI-Skills-Consolidated-2026-11-29, GerdsenAI-Skills-Consolidated-2026-12-01, GerdsenAI-Skills-Consolidated-2026-12-02, **GerdsenAI-Skills-Consolidated-2026-12-03** (latest).
 
-Related to GerdsenAI-Local #474 (Portal alignment, Repowise wiki, issue consolidation), #457 (security sessions), #434 (trust paths), #447 (eMudhra coordination), #494 (Globe Escape ownership), #499 (review residuals).
+Related to GerdsenAI-Local #474 (Portal alignment, Repowise wiki, issue consolidation), #457 (security sessions), #434 (trust paths), #447 (eMudhra coordination), #494 (Globe Escape ownership), #499 (review residuals), Isaac-SHim bug cluster #279-#262.
 
 ## Installation
 
@@ -39,7 +39,7 @@ Copy skill folders into agent skill directories (e.g. `~/.claude/skills/`, `~/.c
 
 ## Images and Screenshots
 
-Where a GUI or output example applies (Local AI Suite dashboard, Jetson flash logs, Meshtastic map, branded PDF cover, schematic render, Research-Chat UI):
+Where a GUI or output example applies (Local AI Suite dashboard, Jetson flash logs, Meshtastic map, branded PDF cover, schematic render, Research-Chat UI, Isaac HUD):
 - Capture branded screenshots (dark neural theme, rainbow G accents).
 - Place under `docs/images/` or skill-specific folders.
 - Reference in README with alt text preserving Brand 2.1.0 copy.
@@ -49,7 +49,7 @@ Example: Meshtastic mesh visualization and Jetson flash terminal patterns availa
 
 ## Changelog
 
-See CHANGELOG.md for full history. Latest: 2026-12-01 full issue review and optimization (see GerdsenAI-Skills-Consolidated-2026-12-01).
+See CHANGELOG.md for full history. Latest: 2026-12-03 full issue review and optimization (see GerdsenAI-Skills-Consolidated-2026-12-03).
 
 ## Security
 
@@ -68,5 +68,7 @@ Highly secure by default. Local compute stays local. Do not send lab logs, pinmu
 - GerdsenAI-Skills-Consolidated-2026-11-27
 - GerdsenAI-Skills-Consolidated-2026-11-28
 - GerdsenAI-Skills-Consolidated-2026-11-29
-- **GerdsenAI-Skills-Consolidated-2026-12-01** (latest optimized)
+- GerdsenAI-Skills-Consolidated-2026-12-01
+- GerdsenAI-Skills-Consolidated-2026-12-02
+- **GerdsenAI-Skills-Consolidated-2026-12-03** (latest optimized)
 - GerdsenAI-Local, GerdsenAI-Research-Chat, GerdsenAI-Fleet, GrummanAI-Isaac-SHim, Communicator, GrummanAI-Orin-Camera-Lab, GerdsenAI-OSINT-Fusion, GerdsenAI-Weather-Forecasting
