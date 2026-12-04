@@ -29,7 +29,7 @@ All apps (Local/Portal, Research-Chat, Fleet, Isaac-SHim, Jetson nodes, OSINT-Fu
 - Dot-owned receipts and session invalidation on credential changes
 - UniFi segmentation, no public endpoints for sensitive data
 
-See cyber-defense skill and related repos: GerdsenAI-Skills-Secure-Interconnect, GerdsenAI-Skills-Optimized-2026-11-17, GerdsenAI-Skills-Consolidated-2026-11-21, GerdsenAI-Skills-Consolidated-2026-11-22, GerdsenAI-Skills-Consolidated-2026-11-27, GerdsenAI-Skills-Consolidated-2026-11-28, GerdsenAI-Skills-Consolidated-2026-11-29, GerdsenAI-Skills-Consolidated-2026-12-01, GerdsenAI-Skills-Consolidated-2026-12-02, **GerdsenAI-Skills-Consolidated-2026-12-03** (latest).
+See cyber-defense skill and related repos: GerdsenAI-Skills-Secure-Interconnect, GerdsenAI-Skills-Optimized-2026-11-17, GerdsenAI-Skills-Consolidated-2026-11-21, GerdsenAI-Skills-Consolidated-2026-11-22, GerdsenAI-Skills-Consolidated-2026-11-27, GerdsenAI-Skills-Consolidated-2026-11-28, GerdsenAI-Skills-Consolidated-2026-11-29, GerdsenAI-Skills-Consolidated-2026-12-01, GerdsenAI-Skills-Consolidated-2026-12-02, GerdsenAI-Skills-Consolidated-2026-12-03, **GerdsenAI-Skills-Consolidated-2026-12-04** (latest).
 
 Related to GerdsenAI-Local #474 (Portal alignment, Repowise wiki, issue consolidation), #457 (security sessions), #434 (trust paths), #447 (eMudhra coordination), #494 (Globe Escape ownership), #499 (review residuals), Isaac-SHim bug cluster #279-#262.
 
@@ -49,7 +49,7 @@ Example: Meshtastic mesh visualization and Jetson flash terminal patterns availa
 
 ## Changelog
 
-See CHANGELOG.md for full history. Latest: 2026-12-03 full issue review and optimization (see GerdsenAI-Skills-Consolidated-2026-12-03).
+See CHANGELOG.md for full history. Latest: 2026-12-04 full issue review and optimization (see GerdsenAI-Skills-Consolidated-2026-12-04).
 
 ## Security
 
@@ -70,5 +70,7 @@ Highly secure by default. Local compute stays local. Do not send lab logs, pinmu
 - GerdsenAI-Skills-Consolidated-2026-11-29
 - GerdsenAI-Skills-Consolidated-2026-12-01
 - GerdsenAI-Skills-Consolidated-2026-12-02
-- **GerdsenAI-Skills-Consolidated-2026-12-03** (latest optimized)
+- GerdsenAI-Skills-Consolidated-2026-12-03
+- **GerdsenAI-Skills-Consolidated-2026-12-04** (latest optimized)
 - GerdsenAI-Local, GerdsenAI-Research-Chat, GerdsenAI-Fleet, GrummanAI-Isaac-SHim, Communicator, GrummanAI-Orin-Camera-Lab, GerdsenAI-OSINT-Fusion, GerdsenAI-Weather-Forecasting
+- Domain skills: GerdsenAI-Skill-Coding, GerdsenAI-Skill-Edge-Communication, GerdsenAI-Skill-Jetson, GerdsenAI-Skill-Cyber-Defense, GerdsenAI-Skill-Intelligence, GerdsenAI-Skill-Mapping, GerdsenAI-Skill-AI-Training, GerdsenAI-Skill-Schematics
