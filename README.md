@@ -21,7 +21,7 @@ Consolidated, branded agent skills for **GRUMMAN AI** / GerdsenAI workflows.
 
 ## Secure Inter-App Connections
 
-All apps (Local/Portal, Research-Chat, Fleet, Isaac-SHim, Jetson nodes, OSINT-Fusion, Communicator, Weather-Forecasting, NVMe-RunBox, Agentic-Devtools, CLI, Samson, Mabry-EMR, cantata, Minecraft-AI) connect via highly secure means:
+All apps (Local/Portal, Research-Chat, Fleet, Isaac-SHim, Jetson nodes, OSINT-Fusion, Communicator, Weather-Forecasting, NVMe-RunBox, Agentic-Devtools, CLI, Samson, Mabry-EMR, cantata, Minecraft-AI, Para-Intelligence) connect via highly secure means:
 - Tailscale / WireGuard private mesh (fail-closed exit nodes)
 - Local MCP servers and Infisical-style vaults
 - mTLS where applicable, loopback preferred
@@ -29,9 +29,9 @@ All apps (Local/Portal, Research-Chat, Fleet, Isaac-SHim, Jetson nodes, OSINT-Fu
 - Dot-owned receipts and session invalidation on credential changes
 - UniFi segmentation, no public endpoints for sensitive data
 
-See cyber-defense skill and related repos: GerdsenAI-Skills-Secure-Interconnect, GerdsenAI-Skills-Optimized-2026-11-17, GerdsenAI-Skills-Consolidated-2026-11-21, GerdsenAI-Skills-Consolidated-2026-11-22, GerdsenAI-Skills-Consolidated-2026-11-27, GerdsenAI-Skills-Consolidated-2026-11-28, GerdsenAI-Skills-Consolidated-2026-11-29, GerdsenAI-Skills-Consolidated-2026-12-01, GerdsenAI-Skills-Consolidated-2026-12-02, GerdsenAI-Skills-Consolidated-2026-12-03, GerdsenAI-Skills-Consolidated-2026-12-04, GerdsenAI-Skills-Consolidated-2026-12-05, **GerdsenAI-Skills-Consolidated-2026-12-06** (latest).
+See cyber-defense skill and related repos: GerdsenAI-Skills-Secure-Interconnect, GerdsenAI-Skills-Optimized-2026-11-17, GerdsenAI-Skills-Consolidated-2026-11-21, GerdsenAI-Skills-Consolidated-2026-11-22, GerdsenAI-Skills-Consolidated-2026-11-27, GerdsenAI-Skills-Consolidated-2026-11-28, GerdsenAI-Skills-Consolidated-2026-11-29, GerdsenAI-Skills-Consolidated-2026-12-01, GerdsenAI-Skills-Consolidated-2026-12-02, GerdsenAI-Skills-Consolidated-2026-12-03, GerdsenAI-Skills-Consolidated-2026-12-04, GerdsenAI-Skills-Consolidated-2026-12-05, GerdsenAI-Skills-Consolidated-2026-12-06, **GerdsenAI-Skills-Consolidated-2026-12-07** (latest).
 
-Related to GerdsenAI-Local #474 (Portal alignment, Repowise wiki, issue consolidation), #457 (security sessions), #434 (trust paths), #447 (eMudhra coordination), #494 (Globe Escape ownership), #499 (review residuals), Isaac-SHim bug cluster #279-#262.
+Related to GerdsenAI-Local #474 (Portal alignment, Repowise wiki, issue consolidation), #457 (security sessions), #434 (trust paths), #447 (eMudhra coordination), #494 (Globe Escape ownership), #499 (review residuals), Isaac-SHim bug cluster #279-#262, Para #120/#121.
 
 ## Installation
 
@@ -49,7 +49,7 @@ Example: Meshtastic mesh visualization and Jetson flash terminal patterns availa
 
 ## Changelog
 
-See CHANGELOG.md for full history. Latest: 2026-12-06 full issue review and optimization (see GerdsenAI-Skills-Consolidated-2026-12-06).
+See CHANGELOG.md for full history. Latest: 2026-12-07 full issue review and optimization (see GerdsenAI-Skills-Consolidated-2026-12-07).
 
 ## Security
 
@@ -73,6 +73,7 @@ Highly secure by default. Local compute stays local. Do not send lab logs, pinmu
 - GerdsenAI-Skills-Consolidated-2026-12-03
 - GerdsenAI-Skills-Consolidated-2026-12-04
 - GerdsenAI-Skills-Consolidated-2026-12-05
-- **GerdsenAI-Skills-Consolidated-2026-12-06** (latest optimized)
-- GerdsenAI-Local, GerdsenAI-Research-Chat, GerdsenAI-Fleet, GrummanAI-Isaac-SHim, Communicator, GrummanAI-Orin-Camera-Lab, GerdsenAI-OSINT-Fusion, GerdsenAI-Weather-Forecasting
+- GerdsenAI-Skills-Consolidated-2026-12-06
+- **GerdsenAI-Skills-Consolidated-2026-12-07** (latest optimized)
+- GerdsenAI-Local, GerdsenAI-Research-Chat, GerdsenAI-Fleet, GrummanAI-Isaac-SHim, Communicator, GrummanAI-Orin-Camera-Lab, GerdsenAI-OSINT-Fusion, GerdsenAI-Weather-Forecasting, Para-Intelligence
 - Domain skills: GerdsenAI-Skill-Coding, GerdsenAI-Skill-Edge-Communication, GerdsenAI-Skill-Jetson, GerdsenAI-Skill-Cyber-Defense, GerdsenAI-Skill-Intelligence, GerdsenAI-Skill-Mapping, GerdsenAI-Skill-AI-Training, GerdsenAI-Skill-Schematics
