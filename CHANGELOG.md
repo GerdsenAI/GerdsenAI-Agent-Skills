@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-11
+- Full review of open GH issues across GerdsenAI org. Key counts: GerdsenAI-Research-Chat ~171 (classification failover, UI/a11y, security/rate limit, streaming bugs), GerdsenAI-Local ~65 (Portal #474, trust paths), GrummanAI-Isaac-SHim ~38 (HUD/sidecar), Open-ROS2-Agent ~56, OptiMac ~24, OSINT-Fusion ~21, cantata ~20, Jetson-Orin-Voice-Assistant ~17, others. Themes unchanged: security first, local-first, edge/mesh, evidence, consolidation.
+- Created new private `GerdsenAI-Skills-Consolidated-2026-12-11` with further optimized skills. Strengthened secure inter-app connections (Tailscale/WireGuard fail-closed, local MCP, vaults, mTLS, Meshtastic fallback, Dot receipts, session invalidation, UniFi). Prioritized security, evidence grounding (grumman-research), issue consolidation procedures. Added image/screenshot guidance and branded generated examples (logo, mesh map, Jetson schematic).
+- No breaking changes. No GitHub Actions used. Branding preserved (GRUMMAN AI / GerdsenAI, four-section G, Brand 2.1.0). Local-first. Sourced claims only. Sovereign Intelligence Builds a Brighter Tomorrow.
+
 ## 2026-12-03
 - Full review of open GH issues across GerdsenAI org. Latest key items: Isaac-SHim bug cluster (#279-#262 HUD/sidecar/play/accessibility/allocations), Samson #526/#529/#525 (notarization, provider SRP, testing), Local #474 (P0 Portal consolidation), #499 residuals, #494 Globe Escape, #447 security, cantata voice/desktop, Communicator #1 Meshtastic, Branding #5.
 - Created new private `GerdsenAI-Skills-Consolidated-2026-12-03` with further optimized skills. Strengthened secure inter-app connections (Tailscale/WireGuard fail-closed, local MCP, vaults, mTLS, Meshtastic fallback, Dot receipts, session invalidation, UniFi, Apple notarization). Prioritized Isaac bug consolidation, security, testing, provider modularity, evidence grounding, accessibility. Added image/screenshot guidance and branded examples.
