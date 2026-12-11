@@ -29,7 +29,7 @@ All apps (Local/Portal / Local-AI-Suite, Research-Chat, Fleet, Isaac-SHim, Jetso
 - Dot-owned receipts and session invalidation on credential changes
 - UniFi segmentation, no public endpoints for sensitive data
 
-See cyber-defense skill and related repos: GerdsenAI-Skills-Secure-Interconnect, and dated consolidated up to **GerdsenAI-Skills-Consolidated-2026-12-10** (latest).
+See cyber-defense skill and related repos: GerdsenAI-Skills-Secure-Interconnect, and dated consolidated up to **GerdsenAI-Skills-Consolidated-2026-12-11** (latest).
 
 Related to Local-AI-Suite #242 (window guardrails), #216 (redesign), GerdsenAI-Local #474 (Portal alignment, Repowise wiki, issue consolidation), #457 (security sessions), #434 (trust paths), #447 (eMudhra coordination), #494 (Globe Escape ownership), #499 (review residuals), Isaac-SHim bug cluster #279-#262, Para #120/#121.
 
@@ -49,7 +49,7 @@ Example: Meshtastic mesh visualization and Jetson flash terminal patterns availa
 
 ## Changelog
 
-See CHANGELOG.md for full history. Latest: 2026-12-10 full issue review and optimization (see GerdsenAI-Skills-Consolidated-2026-12-10).
+See CHANGELOG.md for full history. Latest: 2026-12-11 full issue review and optimization (see GerdsenAI-Skills-Consolidated-2026-12-11).
 
 ## Security
 
@@ -77,6 +77,7 @@ Highly secure by default. Local compute stays local. Do not send lab logs, pinmu
 - GerdsenAI-Skills-Consolidated-2026-12-07
 - GerdsenAI-Skills-Consolidated-2026-12-08
 - GerdsenAI-Skills-Consolidated-2026-12-09
-- **GerdsenAI-Skills-Consolidated-2026-12-10** (latest optimized)
+- GerdsenAI-Skills-Consolidated-2026-12-10
+- **GerdsenAI-Skills-Consolidated-2026-12-11** (latest optimized)
 - GerdsenAI-Local, GerdsenAI-Local-AI-Suite, GerdsenAI-Research-Chat, GerdsenAI-Fleet, GrummanAI-Isaac-SHim, Communicator, GrummanAI-Orin-Camera-Lab, GerdsenAI-OSINT-Fusion, GerdsenAI-Weather-Forecasting, Para-Intelligence
 - Domain skills: GerdsenAI-Skill-Coding, GerdsenAI-Skill-Edge-Communication, GerdsenAI-Skill-Jetson, GerdsenAI-Skill-Cyber-Defense, GerdsenAI-Skill-Intelligence, GerdsenAI-Skill-Mapping, GerdsenAI-Skill-AI-Training, GerdsenAI-Skill-Schematics
